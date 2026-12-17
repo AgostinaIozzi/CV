@@ -9,7 +9,7 @@ This repository collects reports from my studies and research projects, most rec
 ### Master's thesis (in progress)
 **Listening to drying clay: acoustic emission for monitoring desiccation cracking** (provisional title)
 Supervisor: Prof. Eduard Vives, Functional Materials and Phase Transitions Group, Universitat de Barcelona.
-Acoustic emission and time-lapse photography of desiccation cracking in thin clay layers. The poster, the seminar slides, the analysis code (`dta_analysis.py` reads the raw acoustic-emission files and analyses the hits; `crack_deformation.py` registers the photographs and measures cracks, deformation and colour changes) and a sample of the experimental data are in a separate repository: [AgostinaIozzi/tfm](https://github.com/AgostinaIozzi/tfm).
+Acoustic emission and time-lapse photography of desiccation cracking in thin clay layers. The poster, the seminar slides, the analysis code (`dta_analysis.py` reads the raw acoustic-emission files and analyses the hits; `crack_deformation.py` registers the photographs and measures cracks, deformation and colour changes) and a sample of the experimental data are in a separate repository: [AgostinaIozzi/tfm](https://github.com/AgostinaIozzi/tfm), archived on Zenodo with DOI [10.5281/zenodo.25336282](https://doi.org/10.5281/zenodo.25336282).
 
 ### MSc course projects (2025)
 Three course projects from the MSc in Physics of Complex Systems and Biophysics (Universitat de Barcelona).
@@ -50,7 +50,7 @@ Licensing is described in the LICENSE files:
 
 ## Authorship and publication
 
-* **Master's thesis:** A. Iozzi Acosta; supervisor E. Vives. In progress; code, example data and presentations in [AgostinaIozzi/tfm](https://github.com/AgostinaIozzi/tfm).
+* **Master's thesis:** A. Iozzi Acosta; supervisor E. Vives. In progress; code, example data and presentations in [AgostinaIozzi/tfm](https://github.com/AgostinaIozzi/tfm) (DOI [10.5281/zenodo.25336282](https://doi.org/10.5281/zenodo.25336282)).
 * **Complex Networks report:** A. Iozzi Acosta. Unpublished course report (2025).
 * **Big Data mini article:** A. Iozzi Acosta (corresponding author), G. Argany, I. Martínez, S. Gallego, V. Marković. Unpublished course project (2025).
 * **Cooperation keeps time:** A. Iozzi Acosta. Unpublished course comment (2025).
