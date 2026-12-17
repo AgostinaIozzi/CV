@@ -9,7 +9,7 @@ This repository collects reports from my studies and research projects, most rec
 ### Master's thesis (in progress)
 **Listening to drying clay: acoustic emission for monitoring desiccation cracking** (provisional title)
 Supervisor: Prof. Eduard Vives, Functional Materials and Phase Transitions Group, Universitat de Barcelona.
-Acoustic emission and time-lapse photography of desiccation cracking in thin clay layers. The poster and seminar slides are in a separate repository: [AgostinaIozzi/TFM](https://github.com/AgostinaIozzi/TFM).
+Acoustic emission and time-lapse photography of desiccation cracking in thin clay layers. The poster, the seminar slides, the analysis code (`dta_analysis.py` reads the raw acoustic-emission files and analyses the hits; `crack_deformation.py` registers the photographs and measures cracks, deformation and colour changes) and a sample of the experimental data are in a separate repository: [AgostinaIozzi/tfm](https://github.com/AgostinaIozzi/tfm).
 
 ### MSc course projects (2025)
 Three course projects from the MSc in Physics of Complex Systems and Biophysics (Universitat de Barcelona).
@@ -33,14 +33,35 @@ Network model of the Gran Canaria power grid with stochastic demand and battery-
 
 ### Bachelor's thesis (2025)
 **Visualizing chess: a multilayer network analysis**
-Supervisor: Prof. Marián Boguñá, Universitat de Barcelona.
+[Thesis](TFG_Iozzi_Acosta_Agostina.pdf) · Supervisor: Prof. Marián Boguñá, Universitat de Barcelona.
 I modelled chess as two six-layer multiplex networks (one layer per type of piece, one multiplex per colour) and related the network metrics of each layer to the movement rules of each piece. I then simulated 10⁶ games for each combination of strategies (moves biased towards a given type of piece), used survival analysis with Weibull fits to set the game-length cutoff, and visualised one of the simulated games as a dynamic multilayer network.
 
 ### High-school research project (2021)
+[Report](TR_Iozzi_Acosta_Agostina.pdf)
 SI/SIR epidemic models used to interpret COVID-19 data from seven territories.
+
+## Licensing
+
+Licensing is described in the LICENSE files:
+
+* Reports and texts (`*.pdf`, `*.md` and the report inside `Report_ComplexNetworks_Iozzi_Acosta_Agostina.zip`): Creative Commons Attribution 4.0 International ([`LICENSE`](LICENSE))
+* Python code inside `Report_ComplexNetworks_Iozzi_Acosta_Agostina.zip`: MIT License ([`CODE LICENSE`](CODE%20LICENSE))
+* The SURF@IFISC proceedings paper is not hosted here; it is linked from its original source.
+
+## Authorship and publication
+
+* **Master's thesis:** A. Iozzi Acosta; supervisor E. Vives. In progress; code, example data and presentations in [AgostinaIozzi/tfm](https://github.com/AgostinaIozzi/tfm).
+* **Complex Networks report:** A. Iozzi Acosta. Unpublished course report (2025).
+* **Big Data mini article:** A. Iozzi Acosta (corresponding author), G. Argany, I. Martínez, S. Gallego, V. Marković. Unpublished course project (2025).
+* **Cooperation keeps time:** A. Iozzi Acosta. Unpublished course comment (2025).
+* **SURF@IFISC proceedings paper:** A. Iozzi Acosta, M. Martínez-Barbeito, P. Colet. Published in *Proceedings of the 2024 SURF@IFISC Fellowships*, IFISC (CSIC-UIB), pp. 44–57 ([PDF](https://ifisc.uib-csic.es/documents/1580/SURF_Proceedings_2024.pdf)).
+* **Bachelor's thesis:** A. Iozzi Acosta; supervisor M. Boguñá. Universitat de Barcelona (2025).
+* **High-school research project:** A. Iozzi Acosta (2021).
+
+If you use any of these works, please cite them with their authors.
 
 ## Contact
 
-ORCID: [0009-0004-6370-8601](https://orcid.org/0009-0004-6370-8601) · GitHub: [@AgostinaIozzi](https://github.com/AgostinaIozzi)
-
-The reports are shared for reference. If you use them, please cite the original work.
+* Author: Agostina Iozzi Acosta
+   * ORCID: [0009-0004-6370-8601](https://orcid.org/0009-0004-6370-8601)
+   * GitHub: [@AgostinaIozzi](https://github.com/AgostinaIozzi)
